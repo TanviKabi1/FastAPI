@@ -1,0 +1,6 @@
+$kind: http-request
+name: Latest Post
+description: ""
+url: http://127.0.0.1:8000/post/1
+method: DELETE
+order: 6000
