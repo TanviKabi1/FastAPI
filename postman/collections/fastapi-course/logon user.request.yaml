@@ -1,13 +1,4 @@
 $kind: http-request
-url: http://127.0.0.1:8000/login
-method: POST
-body:
-  type: formdata
-  content:
-    - type: text
-      key: username
-      value: carl@gmail.com
-    - type: text
-      key: password
-      value: password123
+url: ""
+method: GET
 order: 10000

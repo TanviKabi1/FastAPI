@@ -1,8 +1,20 @@
 $kind: http-request
 description: ""
-url: http://127.0.0.1:8000/posts/
+url: http://127.0.0.1:8000/post
 method: POST
 body:
   type: json
-  content: "{\n  \"title\": \"beaches\",\n  \"content\": \"Learning FastAPI\",\n  \"published\": true\n}"
+  content: "{\r
+
+    \   \r
+
+    \    \"title\": \"beaches\",\r
+
+    \    \"content\": \"Learning FastAPI\",\r
+
+    \    \"published\": true,\r
+
+    \    \"rating\": 4\r
+
+    }\r\n"
 order: 2000
