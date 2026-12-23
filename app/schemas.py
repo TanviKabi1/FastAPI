@@ -1,4 +1,4 @@
-from pydantic import BaseModel, ConfigDict, EmailStr, Field
+from pydantic import BaseModel, EmailStr, Field
 from datetime import datetime
 from typing import Optional
 
@@ -15,7 +15,8 @@ class UserOut(BaseModel):
     email: EmailStr
     created_at: datetime
 
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
 
 
 class Post(PostBase):
@@ -24,14 +25,16 @@ class Post(PostBase):
     owner_id: int
     owner: UserOut
 
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
 
 
 class PostOut(BaseModel):
     Post: Post
     votes: int
 
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
 
 
 class UserCreate(BaseModel):
@@ -50,7 +53,7 @@ class Token(BaseModel):
 
 
 class TokenData(BaseModel):
-    id: Optional[int] = None
+    id: Optional[str] = None
 
 
 class Vote(BaseModel):
