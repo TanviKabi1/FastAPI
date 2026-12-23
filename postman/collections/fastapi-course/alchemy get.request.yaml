@@ -1,7 +1,4 @@
 $kind: http-request
-url: http://127.0.0.1:8000/sqlalchemy
+url: http://127.0.0.1:8000/posts/
 method: GET
-body:
-  type: json
-  content: "{\r\n    \"data\": []\r\n}"
 order: 7000

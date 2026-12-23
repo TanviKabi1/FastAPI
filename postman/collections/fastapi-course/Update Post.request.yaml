@@ -1,5 +1,8 @@
 $kind: http-request
 description: ""
-url: Update Post
-method: GET
+url: http://127.0.0.1:8000/posts/1
+method: PUT
+body:
+  type: json
+  content: "{\n  \"title\": \"updated title\",\n  \"content\": \"updated content\",\n  \"published\": true\n}"
 order: 5000

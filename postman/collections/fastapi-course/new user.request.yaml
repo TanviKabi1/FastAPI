@@ -1,4 +1,7 @@
 $kind: http-request
-url: ""
-method: GET
+url: http://127.0.0.1:8000/users/
+method: POST
+body:
+  type: json
+  content: "{\n  \"email\": \"user@example.com\",\n  \"password\": \"password123\"\n}"
 order: 8000
